@@ -7,7 +7,7 @@
 | Layihə | Təsvir | Texnologiyalar |
 |---|---|---|
 | [İşə Başla](https://github.com/akif-babazade/IseBasla-ilk-Seyfem) | Təcrübə tələb etməyən iş elanları saytı · [canlı bax](https://akif-babazade.github.io/IseBasla-ilk-Seyfem/) | HTML, CSS, JavaScript |
-| [SE201 Tədris](https://github.com/akif-babazade/SE201-Tedris) | Kursda keçdiyim bütün dərslər, məşqlər və ev tapşırıqları bir yerdə | C#, .NET, HTML, Git |
+| [SE201 Tədris](https://github.com/akif-babazade/code-academy-dersler) | Kursda keçdiyim bütün dərslər, məşqlər və ev tapşırıqları bir yerdə | C#, .NET, HTML, Git |
 
 ## 🛠 Öyrəndiyim texnologiyalar
 
