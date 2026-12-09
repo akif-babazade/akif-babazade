@@ -7,7 +7,7 @@
 | Layihə | Təsvir | Texnologiyalar |
 |---|---|---|
 | [İşə Başla](https://github.com/akif-babazade/IseBasla-ilk-Seyfem) | Təcrübə tələb etməyən iş elanları saytı · [canlı bax](https://akif-babazade.github.io/IseBasla-ilk-Seyfem/) | HTML, CSS, JavaScript |
-| [MeMi Optik](https://github.com/akif-babazade/MeMi-Optik) | Kemerdəki optika mağazası üçün 5 dilli sayt: kolleksiya və filtrlər, hədiyyə çarxı, WhatsApp asistanı · [canlı bax](https://akif-babazade.github.io/MeMi-Optik/) | HTML, CSS, JavaScript |
+| [MeMi Optik](https://github.com/akif-babazade/memi-optik) | Kemerdəki optika mağazası üçün 5 dilli sayt: kolleksiya və filtrlər, hədiyyə çarxı, WhatsApp asistanı · [canlı bax](https://akif-babazade.github.io/memi-optik/) | HTML, CSS, JavaScript |
 | [SE201 Tədris](https://github.com/akif-babazade/code-academy-dersler) | Kursda keçdiyim bütün dərslər, məşqlər və ev tapşırıqları bir yerdə | C#, .NET, HTML, Git |
 
 ## 🛠 Öyrəndiyim texnologiyalar
