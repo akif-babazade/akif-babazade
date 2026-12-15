@@ -9,6 +9,7 @@
 | [İşə Başla](https://github.com/akif-babazade/IseBasla-ilk-Seyfem) | Təcrübə tələb etməyən iş elanları saytı · [canlı bax](https://akif-babazade.github.io/IseBasla-ilk-Seyfem/) | HTML, CSS, JavaScript |
 | [MeMi Optik](https://github.com/akif-babazade/memi-optik) | Kemerdəki optika mağazası üçün 5 dilli sayt: kolleksiya və filtrlər, hədiyyə çarxı, WhatsApp asistanı · [canlı bax](https://akif-babazade.github.io/memi-optik/) | HTML, CSS, JavaScript |
 | [SE201 Tədris](https://github.com/akif-babazade/code-academy-dersler) | Kursda keçdiyim bütün dərslər, məşqlər və ev tapşırıqları bir yerdə | C#, .NET, HTML, Git |
+| [Inheritance: Product, Book, Shape](https://github.com/akif-babazade/Inheritance-Product-Book-Shape) | C#-da miras (inheritance) tapşırığı: Product/Book, Shape/Circle/Rectangle və konsol menyusu | C#, .NET, OOP |
 
 ## 🛠 Öyrəndiyim texnologiyalar
 
