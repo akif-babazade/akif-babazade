@@ -10,6 +10,7 @@
 | [MeMi Optik](https://github.com/akif-babazade/memi-optik) | Kemerdəki optika mağazası üçün 5 dilli sayt: kolleksiya və filtrlər, hədiyyə çarxı, WhatsApp asistanı · [canlı bax](https://akif-babazade.github.io/memi-optik/) | HTML, CSS, JavaScript |
 | [SE201 Tədris](https://github.com/akif-babazade/code-academy-dersler) | Kursda keçdiyim bütün dərslər, məşqlər və ev tapşırıqları bir yerdə | C#, .NET, HTML, Git |
 | [Inheritance: Product, Book, Shape](https://github.com/akif-babazade/Inheritance-Product-Book-Shape) | C#-da miras (inheritance) tapşırığı: Product/Book, Shape/Circle/Rectangle və konsol menyusu | C#, .NET, OOP |
+| [C# Ev Tapşırıqları](https://github.com/akif-babazade/CSharp-Homework-Tasks) | İki ev tapşırığı bir solution-da: bank kartları (interface + extension metod) və onlayn mağaza (məhsul və sifariş servisləri) | C#, .NET, OOP |
 
 ## 🛠 Öyrəndiyim texnologiyalar
 
